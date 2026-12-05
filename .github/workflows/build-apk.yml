@@ -35,7 +35,7 @@ jobs:
           mkdir -p project
           unzip -q "$ZIP_FILE" -d project
 
-      - 
+             
       - name: Build Debug APK
         run: |
           GRADLEW=$(find project -type f -name gradlew -print -quit)
@@ -60,7 +60,7 @@ jobs:
           cd "$PROJECT_DIR"
           chmod +x gradlew
           ./gradlew assembleDebug
-          
+
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
